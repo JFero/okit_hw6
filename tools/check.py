@@ -69,6 +69,9 @@ def main():
     for title, args in steps:
         result = run(title, args)
         if result.returncode:
+            details = (result.stdout + result.stderr)[-6000:]
+            details = details.replace('%', '%25').replace('\r', '%0D').replace('\n', '%0A')
+            print(f"::error title={title}::{details}", flush=True)
             return result.returncode
 
     result = run("9. Дополнительный bandit: tests (исходные замечания)", ["bandit", "-r", "tests", "-f", "json"])
@@ -80,6 +83,9 @@ def main():
     expected = json.loads(Path("config/reviewed-test-findings.json").read_text(encoding="utf-8"))
     if audit["errors"] or actual != expected:
         append("**Ошибка:** аудит tests изменился; требуется разбор новых замечаний.\n")
+        missing = [item for item in expected if item not in actual]
+        added = [item for item in actual if item not in expected]
+        print(f"::error title=Bandit tests review::Errors={audit['errors']}; missing={missing}; added={added}", flush=True)
         return 1
     counts = dict(collections.Counter(issue["test_id"] for issue in audit["results"]))
     append(f"Результат сверки с поштучно рассмотренными замечаниями: **успех**.\n\n"
