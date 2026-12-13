@@ -1,39 +1,39 @@
 [
   {
     "file": "tests/ru/hse/client/TestServerClientSystem.py",
-    "line": 44,
-    "rule": "B603",
-    "code_sha256": "71abcf2b73b06989f4557ba8c2bb8c27c0fc04ce0102132e1a4ecddf9bf9a213"
-  },
-  {
-    "file": "tests/ru/hse/client/TestServerClientSystem.py",
-    "line": 5,
+    "line": 4,
     "rule": "B404",
-    "code_sha256": "eda6f1be1ce0c1f973521f691bfab594eb74115991e0f2cdcda77e3df6d7e86a"
+    "code_sha256": "cdd10a2bc4fac9019883385321217778d61df0289f30431b708b5b1fb2a5c5b0"
   },
   {
     "file": "tests/ru/hse/client/TestServerClientSystem.py",
-    "line": 68,
-    "rule": "B101",
-    "code_sha256": "563d8a16dcb7a18b960a9002afd10821206557df378ee0bbf1cbee346082b11c"
+    "line": 45,
+    "rule": "B603",
+    "code_sha256": "c306fcbd19e7ab8a0f2a2f1b69fe64623f16b3d7aa1ff2d4d37a58abaeb6328f"
   },
   {
     "file": "tests/ru/hse/client/TestServerClientSystem.py",
     "line": 69,
     "rule": "B101",
-    "code_sha256": "62d82c98e5a321f5611b47cc5750f69f592a5cbfb925b9a6d40e09d869c3993f"
+    "code_sha256": "f4bf6798d5012ed21a99d10f22f04f44cc0f342c924c1f81e37ea6f6da106e4d"
   },
   {
     "file": "tests/ru/hse/client/TestServerClientSystem.py",
-    "line": 84,
+    "line": 70,
     "rule": "B101",
-    "code_sha256": "e12e458422c8486e46a08b02efcd7f22ff8aee6f7f9f4931d5c25d86dea93523"
+    "code_sha256": "94abd113d5a61913ac160603f912f53fbfcd5354152ba15e2c5be1ff7fcf075e"
   },
   {
     "file": "tests/ru/hse/client/TestServerClientSystem.py",
     "line": 85,
     "rule": "B101",
-    "code_sha256": "f528229f107a1c606dc4d7b254a29b33c90843cabd08c10018820e3f6513b329"
+    "code_sha256": "a1e6b3fe1c6c6def374c666a0656b3758f262709a5a43fb54577641e00ae39a6"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerClientSystem.py",
+    "line": 86,
+    "rule": "B101",
+    "code_sha256": "612be4e2d73992627bf74e30db79a668a8918f018f05271f60884037b7ab9f0f"
   },
   {
     "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",

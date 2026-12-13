@@ -78,7 +78,7 @@ All done! ✨ 🍰 ✨
 Код возврата: **0**
 
 ```text
-Run started:2026-12-13 13:47:55.752277+00:00
+Run started:2026-12-13 13:56:08.878268+00:00
 
 Test results:
 	No issues identified.
@@ -117,7 +117,7 @@ Files skipped (0):
 ```text
 ........................................................................ [ 85%]
 ............                                                             [100%]
-84 passed in 7.39s
+84 passed in 7.23s
 
 ```
 
@@ -140,7 +140,7 @@ Files skipped (0):
 ```text
 {
   "errors": [],
-  "generated_at": "2026-12-13T13:48:05Z",
+  "generated_at": "2026-12-13T13:56:18Z",
   "metrics": {
     "_totals": {
       "CONFIDENCE.HIGH": 158,
@@ -236,7 +236,7 @@ Files skipped (0):
   },
   "results": [
     {
-      "code": "4 import pytest\n5 from subprocess import Popen, PIPE, TimeoutExpired\n6 import shutil\n",
+      "code": "3 import pytest\n4 from subprocess import Popen, PIPE, TimeoutExpired\n5 import shutil\n",
       "col_offset": 0,
       "end_col_offset": 50,
       "filename": "tests\\ru\\hse\\client\\TestServerClientSystem.py",
@@ -247,16 +247,16 @@ Files skipped (0):
       },
       "issue_severity": "LOW",
       "issue_text": "Consider possible security implications associated with the subprocess module.",
-      "line_number": 5,
+      "line_number": 4,
       "line_range": [
-        5
+        4
       ],
       "more_info": "https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b404-import-subprocess",
       "test_id": "B404",
       "test_name": "blacklist"
     },
     {
-      "code": "43                 text=True,\n44                 shell=False,\n45             )\n46             try:\n47                 _wait_port(\"127.0.0.1\", 7000, timeout_s=12)\n48                 yield \"local-server\"\n49             finally:\n50                 try:\n51                     process.communicate(input=\"stop\\n\", timeout=5)\n52                 except TimeoutExpired:\n53                     process.kill()\n",
+      "code": "44                 text=True,\n45                 shell=False,\n46             )\n47             try:\n48                 _wait_server(process, log_path)\n49                 yield \"local-server\"\n50             finally:\n51                 try:\n52                     process.communicate(input=\"stop\\n\", timeout=5)\n53                 except TimeoutExpired:\n54                     process.kill()\n",
       "col_offset": 22,
       "end_col_offset": 13,
       "filename": "tests\\ru\\hse\\client\\TestServerClientSystem.py",
@@ -267,9 +267,8 @@ Files skipped (0):
       },
       "issue_severity": "LOW",
       "issue_text": "subprocess call - check for execution of untrusted input.",
-      "line_number": 44,
+      "line_number": 45,
       "line_range": [
-        37,
         38,
         39,
         40,
@@ -277,36 +276,17 @@ Files skipped (0):
         42,
         43,
         44,
-        45
+        45,
+        46
       ],
       "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b603_subprocess_without_shell_equals_true.html",
       "test_id": "B603",
       "test_name": "subprocess_without_shell_equals_true"
     },
     {
-      "code": "67         # assert\n68         assert account is not None\n69         assert account.active_session\n",
+      "code": "68         # assert\n69         assert account is not None\n70         assert account.active_session\n",
       "col_offset": 8,
       "end_col_offset": 34,
-      "filename": "tests\\ru\\hse\\client\\TestServerClientSystem.py",
-      "issue_confidence": "HIGH",
-      "issue_cwe": {
-        "id": 703,
-        "link": "https://cwe.mitre.org/data/definitions/703.html"
-      },
-      "issue_severity": "LOW",
-      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
-      "line_number": 68,
-      "line_range": [
-        68
-      ],
-      "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b101_assert_used.html",
-      "test_id": "B101",
-      "test_name": "assert_used"
-    },
-    {
-      "code": "68         assert account is not None\n69         assert account.active_session\n70 \n",
-      "col_offset": 8,
-      "end_col_offset": 37,
       "filename": "tests\\ru\\hse\\client\\TestServerClientSystem.py",
       "issue_confidence": "HIGH",
       "issue_cwe": {
@@ -324,9 +304,9 @@ Files skipped (0):
       "test_name": "assert_used"
     },
     {
-      "code": "83         # assert\n84         assert account is not None\n85         assert account.active_session\n",
+      "code": "69         assert account is not None\n70         assert account.active_session\n71 \n",
       "col_offset": 8,
-      "end_col_offset": 34,
+      "end_col_offset": 37,
       "filename": "tests\\ru\\hse\\client\\TestServerClientSystem.py",
       "issue_confidence": "HIGH",
       "issue_cwe": {
@@ -335,18 +315,18 @@ Files skipped (0):
       },
       "issue_severity": "LOW",
       "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
-      "line_number": 84,
+      "line_number": 70,
       "line_range": [
-        84
+        70
       ],
       "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b101_assert_used.html",
       "test_id": "B101",
       "test_name": "assert_used"
     },
     {
-      "code": "84         assert account is not None\n85         assert account.active_session\n86 \n",
+      "code": "84         # assert\n85         assert account is not None\n86         assert account.active_session\n",
       "col_offset": 8,
-      "end_col_offset": 37,
+      "end_col_offset": 34,
       "filename": "tests\\ru\\hse\\client\\TestServerClientSystem.py",
       "issue_confidence": "HIGH",
       "issue_cwe": {
@@ -358,6 +338,26 @@ Files skipped (0):
       "line_number": 85,
       "line_range": [
         85
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b101_assert_used.html",
+      "test_id": "B101",
+      "test_name": "assert_used"
+    },
+    {
+      "code": "85         assert account is not None\n86         assert account.active_session\n87 \n",
+      "col_offset": 8,
+      "end_col_offset": 37,
+      "filename": "tests\\ru\\hse\\client\\TestServerClientSystem.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "line_number": 86,
+      "line_range": [
+        86
       ],
       "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b101_assert_used.html",
       "test_id": "B101",

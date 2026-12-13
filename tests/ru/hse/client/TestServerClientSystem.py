@@ -1,6 +1,5 @@
 import os
 import time
-import socket
 import pytest
 from subprocess import Popen, PIPE, TimeoutExpired
 import shutil
@@ -10,15 +9,17 @@ from secrets import randbelow
 from ru.hse.client.Client import Client
 
 
-def _wait_port(host: str, port: int, timeout_s: float = 10.0) -> None:
-    deadline = time.time() + timeout_s
-    while time.time() < deadline:
-        try:
-            with socket.create_connection((host, port), timeout=0.3):
-                return
-        except OSError:
-            time.sleep(0.1)
-    raise RuntimeError(f"Server did not start on {host}:{port} within {timeout_s}s")
+def _wait_server(process, log_path: Path, timeout_s: float = 12.0) -> None:
+    deadline = time.monotonic() + timeout_s
+    while time.monotonic() < deadline:
+        log = log_path.read_text(encoding="utf-8", errors="replace")
+        if process.poll() is not None:
+            raise RuntimeError(f"Java server exited during startup:\n{log}")
+        # Server.main prints this only after every HTTP route is registered.
+        if "Enter stop to stop a server:" in log:
+            return
+        time.sleep(0.1)
+    raise RuntimeError(f"Server did not become ready within {timeout_s}s:\n{log}")
 
 
 class TestServerClientSystem:
@@ -44,7 +45,7 @@ class TestServerClientSystem:
                 shell=False,
             )
             try:
-                _wait_port("127.0.0.1", 7000, timeout_s=12)
+                _wait_server(process, log_path)
                 yield "local-server"
             finally:
                 try:
