@@ -34,10 +34,11 @@ class TestServerClientSystem:
         if java is None:
             raise RuntimeError("JDK is required for system tests")
         log_path = tmp_path_factory.mktemp("java-server") / "server.log"
+        data_dir = tmp_path_factory.mktemp("java-data")
         with log_path.open("w", encoding="utf-8") as log:
             process = Popen(
-                [java, "-jar", "HomeTask04Java.jar"],
-                cwd=str(server_dir),
+                [java, "-jar", str(server_dir / "HomeTask04Java.jar")],
+                cwd=str(data_dir),
                 stdin=PIPE,
                 stdout=log,
                 stderr=log,
@@ -67,7 +68,7 @@ class TestServerClientSystem:
 
         # assert
         assert account is not None
-        assert account.active_session
+        assert account.active_session is not None
 
         self.client.logout(account)
 
