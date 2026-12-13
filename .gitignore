@@ -1,0 +1,13 @@
+.tools/
+.idea/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+output/
+server/*.log
+server/*.properties
+server/*.script
+server/*.lck
+server/*.tmp/
+server/*.tmp

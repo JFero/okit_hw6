@@ -1,0 +1,1148 @@
+[
+  {
+    "file": "tests/ru/hse/client/TestServerClientSystem.py",
+    "line": 44,
+    "rule": "B603",
+    "code_sha256": "71abcf2b73b06989f4557ba8c2bb8c27c0fc04ce0102132e1a4ecddf9bf9a213"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerClientSystem.py",
+    "line": 5,
+    "rule": "B404",
+    "code_sha256": "eda6f1be1ce0c1f973521f691bfab594eb74115991e0f2cdcda77e3df6d7e86a"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerClientSystem.py",
+    "line": 68,
+    "rule": "B101",
+    "code_sha256": "563d8a16dcb7a18b960a9002afd10821206557df378ee0bbf1cbee346082b11c"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerClientSystem.py",
+    "line": 69,
+    "rule": "B101",
+    "code_sha256": "62d82c98e5a321f5611b47cc5750f69f592a5cbfb925b9a6d40e09d869c3993f"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerClientSystem.py",
+    "line": 84,
+    "rule": "B101",
+    "code_sha256": "e12e458422c8486e46a08b02efcd7f22ff8aee6f7f9f4931d5c25d86dea93523"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerClientSystem.py",
+    "line": 85,
+    "rule": "B101",
+    "code_sha256": "f528229f107a1c606dc4d7b254a29b33c90843cabd08c10018820e3f6513b329"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 104,
+    "rule": "B101",
+    "code_sha256": "6234fa85c0087bc3a04ef9def742ffeb2496e9aee352d4ea3860439bffc60863"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 107,
+    "rule": "B101",
+    "code_sha256": "9f0f5edfbd42b43a881aef98796327f7fbd67ef7fb3a9a0b743894cac14a74a6"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 108,
+    "rule": "B101",
+    "code_sha256": "de8a08d07876d3925e87e31c746826e189e0a7bbb1d1ce9b771934ec50733560"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 111,
+    "rule": "B101",
+    "code_sha256": "983cda7226ab829a899afa656c372b7722f2d640a792550a3cd03e608a7f9087"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 114,
+    "rule": "B101",
+    "code_sha256": "381ce07c36f5ca1e0c5ab2dfe134e354c5fdfc7f17c255b7eb474de210b06861"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 121,
+    "rule": "B105",
+    "code_sha256": "a1cad00e65d56634277c10df234862643ed507336ba967d128c8193c4b3aa4bf"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 142,
+    "rule": "B101",
+    "code_sha256": "ad74d50603494d11e9b0258cd5065356da2db44afd58791d1f53da35cb6676f6"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 145,
+    "rule": "B101",
+    "code_sha256": "94a4f201f4d51a7812a38debe2352b02f08f0c518221ad116f019add9910051f"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 148,
+    "rule": "B101",
+    "code_sha256": "9e670fcbdf43ea1ad9497ae7299049d4e1b78117f5f79e717e919b72806be87e"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 151,
+    "rule": "B101",
+    "code_sha256": "864be53e6b27f173dde801673cd89889e8ae671ee53381d3f009514bed774d53"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 154,
+    "rule": "B101",
+    "code_sha256": "b4c17fc943adc65e9d74dd8f479f2f6d192d1ac8617b91dcf1dca411f63461ac"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 162,
+    "rule": "B105",
+    "code_sha256": "83a3562f708dbda5fa3a67879dd561ad0cba8895fb7f02a0ce422600d920d099"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 181,
+    "rule": "B101",
+    "code_sha256": "77cc85f1311caad4676ad77481dfd6c009fc66e99b7a366f48d12c67d1114288"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 184,
+    "rule": "B101",
+    "code_sha256": "5df2e2aad4a45e1f7489b798cb3240128830bb12fde1ccfb229b53619947c4c0"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 191,
+    "rule": "B105",
+    "code_sha256": "144bd489b97bcdcc7e96672829709e2e145ec2df7591b3608725047c68e052f8"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 20,
+    "rule": "B105",
+    "code_sha256": "60d7ec8a09830955ce9338a016abb999bef3ad79b0b0936984ab92b8aba8ae50"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 211,
+    "rule": "B101",
+    "code_sha256": "98ce1c1c6a4428acd5a7c047c971d979a47f78949525f3233c3660e8f6f810b7"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 214,
+    "rule": "B101",
+    "code_sha256": "ca6fe490ac7adf11cb3e5ec922e3e6ec15f8f14cc65a1aaf867da77f3f911939"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 217,
+    "rule": "B101",
+    "code_sha256": "c7ee637737d2cfc6b7e7d198b1990f1c8cba465962dc680b721f27fc54a0b477"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 220,
+    "rule": "B101",
+    "code_sha256": "45af15b8df2685e92f4e5332632f2d6cec7b6bbd9818d7b3730f7e5f1d612ce6"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 223,
+    "rule": "B101",
+    "code_sha256": "0076f184c2da275e80865ad81b379bc77b5dd34ce5c656ef39733552c56efbdc"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 230,
+    "rule": "B105",
+    "code_sha256": "dc34c7b396cf04a668f02bb3016f673499590ad44e9a294373290324cb795e9a"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 251,
+    "rule": "B101",
+    "code_sha256": "267e53916a3ae63c60def2e3dc252603796a852fdd57592a7fa9a8ff41f16906"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 254,
+    "rule": "B101",
+    "code_sha256": "68e927a98e7764e409faa4b072a611a3ef458e13ecd0d21f0847d0235e0c6cb7"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 257,
+    "rule": "B101",
+    "code_sha256": "8f835006cfba8d03becd847802516f434c02ea21d00cdec5f5b2059cb57864ad"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 260,
+    "rule": "B101",
+    "code_sha256": "93e766aaa7aecb2f40f3d14d7a63f15fea2ae9632df0c26e916648235b6eb782"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 263,
+    "rule": "B101",
+    "code_sha256": "156990571d2f4fec080a959f8b8c95671b649602245f959603d604b6856097f7"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 276,
+    "rule": "B101",
+    "code_sha256": "3dacac07d0936c91905b81cc5861a297417993960317e34a65f1b74770f42d28"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 279,
+    "rule": "B101",
+    "code_sha256": "fe8fda79ba856928185db73f469eb7a3261fee3f98387b50f2497b7a3b73c4ac"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 282,
+    "rule": "B101",
+    "code_sha256": "9be73203dc150bb2239d5a88e97f7700ab05f4285395a998b2deac8e36d75f59"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 285,
+    "rule": "B101",
+    "code_sha256": "3156ad1b42aa1dbdd6bf9a77772cbc730dee43a51770cdd2e5581ba5b989f94a"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 296,
+    "rule": "B101",
+    "code_sha256": "f513c9afe4a8c3d007311546bdc845ea3671b7f525f4a92af5dcb4aa8cebe2d7"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 299,
+    "rule": "B101",
+    "code_sha256": "eb38bbcdb9caab22f7812d569adc66bbe8dbb2f3d81b840e1ce188643f8a8301"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 302,
+    "rule": "B101",
+    "code_sha256": "d6041a8c93947047b6f33d1a7d7bd94f88194cefd0f7a9cb0bc7fb38c2dc4307"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 305,
+    "rule": "B101",
+    "code_sha256": "c53b1d7d28d29242baa12365a755ff8c0bb3a1346342f6ed04c2bcd39ee16ae1"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 316,
+    "rule": "B101",
+    "code_sha256": "b91665a1c3ebc31ba1e86a3f419f374d5b365630fe8265d1e3965664c7931918"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 319,
+    "rule": "B101",
+    "code_sha256": "edf013a2a38fd2438d11414aa37882cce4ac9069dbf488cba5b3177c54dfb401"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 322,
+    "rule": "B101",
+    "code_sha256": "96caaa52da7eb587656b2e77d1cf22add450974d2a75db4bce53cace0ffe86f0"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 325,
+    "rule": "B101",
+    "code_sha256": "8381cab1acd5307e188d78a55d76edb5c61ae4fae1c8af9667df39fe3eb85cd4"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 342,
+    "rule": "B101",
+    "code_sha256": "c82d5b1e0e868a937878146df0026af1565c3e63bf9c4d32b6a7f82e10d5f114"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 345,
+    "rule": "B101",
+    "code_sha256": "e58a54ab6bf5c07fcd145c2e639c49db3b8e72d99be35ab09726e2c1758e25e7"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 348,
+    "rule": "B101",
+    "code_sha256": "9b055eb9c87905687612e83c3c02f6de3ae12aebf2947702d75b07da6b87e048"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 35,
+    "rule": "B101",
+    "code_sha256": "47abb1f3d785f05f112357c7fce6dd752f0288be345fb441a9ac5630b9e5e946"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 351,
+    "rule": "B101",
+    "code_sha256": "a327bd9c8de9dec6ca826d508d9ab7879e13564de923ed59d96bef9744c7e6ea"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 354,
+    "rule": "B101",
+    "code_sha256": "bf0791b910226fb6aa4339cc3d23966aaf094d7ccdcd5e98cf2db9e420ab57d8"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 36,
+    "rule": "B101",
+    "code_sha256": "6bd6f0e00c3197896a17ffd1888ac9948f4e4cf3360784b4163014880e334943"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 368,
+    "rule": "B101",
+    "code_sha256": "1216aada3e16bd35bc10068aa71b534b5329210c7153d1c7b2e004e682594a62"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 37,
+    "rule": "B101",
+    "code_sha256": "f2a377db388f48d54043cc82c75a8e5fbcbb67618d5b4d2016927cfa1a7e4943"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 371,
+    "rule": "B101",
+    "code_sha256": "47a0d04f9e16b1a72ff0e8e3bbadec095246dd2e9efbfbcd33d1ceff80cd00e9"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 374,
+    "rule": "B101",
+    "code_sha256": "fa60fddf9a304a69b0b03f151874bebe3b914d981792fb8f55e8b4aa41a91531"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 377,
+    "rule": "B101",
+    "code_sha256": "dc1bc318b56b40e709bf5f4f6adb752adfd56698b3c2843956ea825c650d239b"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 380,
+    "rule": "B101",
+    "code_sha256": "70670fe5629549ece1785ba8c101da14c6b84ef6209dbf23fc200f9289bfdbd9"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 394,
+    "rule": "B101",
+    "code_sha256": "fe20cd26d1257f9c73d344ac50c15b5711648f118fbf6c9d38748f78f6ac5a4e"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 397,
+    "rule": "B101",
+    "code_sha256": "f0fb15e4b11ffa1a98d5cc543b03ad3a0ff61c19efca6b7693b49dbae0cd24f9"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 400,
+    "rule": "B101",
+    "code_sha256": "c34acbbca0f055e881d435a416e2f16e6d74a1f2fc26368a5339d69579b76310"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 403,
+    "rule": "B101",
+    "code_sha256": "8b6532fbcebdab063bff0421bf386fe903a1513710b68e33db65f99b1dccc0bc"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 406,
+    "rule": "B101",
+    "code_sha256": "12270c40de6b370b82701dcc011cfe03eab4301f6c51b9f22ed4c7e04b70f4bd"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 413,
+    "rule": "B105",
+    "code_sha256": "343bbb6d7296f332d2722b9ecaa0e51f54a4255d97ccc05e609e2d7ef1fc3f36"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 437,
+    "rule": "B101",
+    "code_sha256": "391f2aef5bda3fc5bf2cad533c85e2b49e654828cc2ae213d0058e53af4a33f1"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 44,
+    "rule": "B105",
+    "code_sha256": "d40e7be315ea40491d297348134839636793ae4ca22e8cee0c2f539fee1abc04"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 440,
+    "rule": "B101",
+    "code_sha256": "223c42e14edc87c452d82ee5e7f227986b9873301ba30f9221bed78c4632d42e"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 443,
+    "rule": "B101",
+    "code_sha256": "d0daebd981a5480653ccda045284ee4cab9ded8069a9288a9868bedc7b06cadf"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 446,
+    "rule": "B101",
+    "code_sha256": "3d8b88d5f2cac8e15dd797d4e56e1cb8464ce3b6ced12b9884e3e451ff0d607a"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 449,
+    "rule": "B101",
+    "code_sha256": "ae457638d137ff19010dcfa0e8c5117e9d6a477f9787ff4ff84663a24bf9f5d3"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 64,
+    "rule": "B101",
+    "code_sha256": "96e98eee1cd7fa6dae355e231ce99ae6e4b8e91b38714f1800204d69fbf73a86"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 67,
+    "rule": "B101",
+    "code_sha256": "8a5494651fa410ef537c846fb78d882117e4f17ae84b2113e742e739ebe06ad3"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 73,
+    "rule": "B101",
+    "code_sha256": "5b6e4c1d84628685b8bf8804690a115d66168e7bca1d8287e6a438401bb803de"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 76,
+    "rule": "B101",
+    "code_sha256": "e09bbdd850267cf3ec1b6d3b05be2b82201334722d23e02e4e1111c365a5f9a7"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "line": 87,
+    "rule": "B105",
+    "code_sha256": "90cc3b519b5d4fa6fd5ab2c7a24596f1287b97b5bd7089ecaf66a983b8c7698f"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 102,
+    "rule": "B101",
+    "code_sha256": "3b6f4d47884346486035113de0d0776c090d1615796b5b11c681cdf6ea9dcb55"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 105,
+    "rule": "B101",
+    "code_sha256": "2155091ac9f8044521af1a83faad28d088e4d97d1300b7426a73497301ccee42"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 121,
+    "rule": "B101",
+    "code_sha256": "ffa31fbd471a74e7f9ff08489fc944dc92ab26a24d4bb457f7989705860bc99f"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 124,
+    "rule": "B101",
+    "code_sha256": "b409bda061b7d82671895fd5911935208b35c844e0abf2b0205d6908c3ee37f1"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 127,
+    "rule": "B101",
+    "code_sha256": "1b652b84a223b6fcc0c9b9a3f67db4ff508e68879315eda3f3a3d5d894d3d94d"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 152,
+    "rule": "B101",
+    "code_sha256": "b275c0640f6b7a9d9b78d7eb3c682d6d4df359deb745c9e3479c9792604bdb36"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 153,
+    "rule": "B101",
+    "code_sha256": "efc7d3f9cbc70e5cac46e126a24f59d4018cb3c886984c1b5efd984bfed00a0c"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 156,
+    "rule": "B101",
+    "code_sha256": "73a4bbf87cf10b349bcf70d584419f06a419cd942de5db20fcf97dc072765f3a"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 188,
+    "rule": "B101",
+    "code_sha256": "9e55cdebbbe456382114221a00e5765a57a82934b0f133ad226757ace6742074"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 189,
+    "rule": "B101",
+    "code_sha256": "84f91e712e7e368ffc303e48cb588dfdc7ef5444b2ee92a562f6dbf6ea101461"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 192,
+    "rule": "B101",
+    "code_sha256": "5bdc9f7e4f454592ac3d85ea0383611ad3f753b6daf919431478b8642c2a7a53"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 195,
+    "rule": "B101",
+    "code_sha256": "edb8d3910cb7464b743dc3735b32f54acf50126c841c6b92a5cc44997a398921"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 198,
+    "rule": "B101",
+    "code_sha256": "3a933c1afa4ca5ff6e89a22e438af59a1f0b4660519fc31f15984b9b14fdd7aa"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 229,
+    "rule": "B101",
+    "code_sha256": "0856385553e204a9da960c3fc411024b40eb142351b8a4436bcdec6cda8ca488"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 232,
+    "rule": "B101",
+    "code_sha256": "b87010a27d52628b3240b05d6652bf0108585c46df5468571c51bf27a59ccfd3"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 235,
+    "rule": "B101",
+    "code_sha256": "c807fb16672051ac9b798202e3fb2c6954b1613ab6d83886a1a2ab48d0f42913"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 250,
+    "rule": "B101",
+    "code_sha256": "e94c87fe2be5a708b4b66c2acfedc7d86cfc9b9bb5eac9034699950286360717"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 253,
+    "rule": "B101",
+    "code_sha256": "f3efcaa251fb6bab37157c2cc7fdfa6a01bef4dae18ae12a7fa103e571812b05"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 256,
+    "rule": "B101",
+    "code_sha256": "19a331c6673fa76c38fe323efdb70c1a3bdc13476bf3cf5dbb1d81f736afb86b"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 27,
+    "rule": "B101",
+    "code_sha256": "3ce1b7f8b7bc51c9b1a42607118e4eb86f6e8a3647520a0eabecce8af3695d2e"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 279,
+    "rule": "B101",
+    "code_sha256": "5d2e48a4ae76d8eeeb9704b17612b10eacdfb6937fc4a8192a38cbe696030f97"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 280,
+    "rule": "B101",
+    "code_sha256": "d71b0bec51e9539b940ef24f69b0ad254a420308cdf8d4fcf1159152306070bc"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 283,
+    "rule": "B101",
+    "code_sha256": "8b79fd47dd29a30fd334a6f4de8040aa37ab827fae44573deab418fc13070269"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 286,
+    "rule": "B101",
+    "code_sha256": "fff49a3ea3495d0ec50dee5bca39cdf92c3209b6ebf0a24e39355dbbf47db20f"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 289,
+    "rule": "B101",
+    "code_sha256": "718aa5cad9bb531d6f2bfec70508b2fb45bfbd60ed101e76897cbe7f90854b54"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 30,
+    "rule": "B101",
+    "code_sha256": "328898ac3d9a18740c97cc693676ad53c901cdb5f694400a5eeb55a8ee71ecd8"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 321,
+    "rule": "B101",
+    "code_sha256": "75634644933e9d87ffe023d4b5f5082c4dc85c5aa846208999b2ae98592df69b"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 324,
+    "rule": "B101",
+    "code_sha256": "41f3a9c58176f7b234ddb258774b04a440132eb3db060aa05dfc4d793e600762"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 327,
+    "rule": "B101",
+    "code_sha256": "d6a08dc4edbf32ee8c4894ae8411f40ea4ac640208ac34ffa10485897c699b2f"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 33,
+    "rule": "B101",
+    "code_sha256": "a767060a343c3902c5688448684f10dc9e5df70e2aa8999c9a34f9d998909136"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 339,
+    "rule": "B101",
+    "code_sha256": "36c40af26a9b2b2e15617622d7f84e15926d9c2ff27fd2bb3dba9354dd370b86"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 57,
+    "rule": "B101",
+    "code_sha256": "cf1a0468eb69d6a8a7e04b089bfbae721f0777b6266a4a46049c320f2aac36d7"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 58,
+    "rule": "B101",
+    "code_sha256": "399e52eead5df227afbd110e1e2a2006aeb307c38490abdcfbbba7e5d86fe118"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 61,
+    "rule": "B101",
+    "code_sha256": "4bdc46f4a5b0373ce4c6a7272705b311c9b64c612ba1e493586d879898205294"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 64,
+    "rule": "B101",
+    "code_sha256": "72038f1d8e36efdef8fd3be15e5376a34c4cf891d726ef73973a9dd2cd6eeeea"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 67,
+    "rule": "B101",
+    "code_sha256": "0c1ee5be4acf5fb2c0ba5e56e0c7c2bf00f40876e514278756ead101a54b1a7c"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+    "line": 99,
+    "rule": "B101",
+    "code_sha256": "4e4caef7db3ca20be7a573c437404e0a436b22607b104374f6d07e22fb86024a"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "line": 100,
+    "rule": "B101",
+    "code_sha256": "77aacc4809b82a0e846b2d72a1a8eb7870054a198c1f2d3c7d3e1c0cf8a6e886"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "line": 107,
+    "rule": "B105",
+    "code_sha256": "1f6462c4cb8ded0b6bab75548fb08086d41a25ded98e3e8356eabc42d2852017"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "line": 130,
+    "rule": "B101",
+    "code_sha256": "09f61525051a072c59316dc55ee0625a9669577731bf18c4edeb967137954bf6"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "line": 138,
+    "rule": "B105",
+    "code_sha256": "f09e135bd0783806f4dafcffa466a07168e00de9dba68f545aa577afbdc996e6"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "line": 160,
+    "rule": "B101",
+    "code_sha256": "34b18cdf6570f7944c5a974b229c7ce1a0432615c274ba6fbe4d38f94aa6ab44"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "line": 163,
+    "rule": "B101",
+    "code_sha256": "5c007cdf17f5d51f932e6958cfd1cfa4513a674878ddcc3359463f303958842d"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "line": 166,
+    "rule": "B101",
+    "code_sha256": "8bca6ac37dacaeaec0e8639f259b0c6f0208ba9e6d1cc2446f3d7b7de6545600"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "line": 173,
+    "rule": "B105",
+    "code_sha256": "999cfe1cd4d07f31580006db816e1ad369b9769df793f51de90d2dd15dfc8cf4"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "line": 186,
+    "rule": "B101",
+    "code_sha256": "eed3e7a2a4e1b906eda2763d1c5b712c706b0d186579799f2a51c05d4f4725d2"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "line": 189,
+    "rule": "B101",
+    "code_sha256": "9b8586d339b49e6c2e6438f9b6a19ca74d0e25d181b915b10d8675e31734d91d"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "line": 190,
+    "rule": "B101",
+    "code_sha256": "f5a4e2bd0a8419fbf2e3de365169ff8beb5b9478afdf7a9bfc3f76171815df2c"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "line": 197,
+    "rule": "B105",
+    "code_sha256": "3976f19c6f14c412fda98ebfb6de01f10ebaf30878142f29bfa02745c912394c"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "line": 21,
+    "rule": "B105",
+    "code_sha256": "adf04c5528307d5e0ba85ee5b0c05faa42fc67a5e92364477f81570cd4ff7417"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "line": 216,
+    "rule": "B101",
+    "code_sha256": "0ca19c703bb4566c414d3b84351bef6ee85da169bab7581e80af6dbd8fbad832"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "line": 228,
+    "rule": "B105",
+    "code_sha256": "ca19b84439e8a01c28d1edf8745f883b889081b9349095beec16726c1d6a1d7c"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "line": 249,
+    "rule": "B101",
+    "code_sha256": "bb2065eee99ffcbd06ddf3eecf86bf95efef92eb2b73942ce1c0ed13b0304db7"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "line": 252,
+    "rule": "B101",
+    "code_sha256": "75741b5458cf5d5f4c612a32a23c7cdac5dffccbbb21ff716ec962ff80c51b3e"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "line": 259,
+    "rule": "B105",
+    "code_sha256": "ccd093a4d8166b9bb4af0c00c54e02753838dbf0329e8b6468e049e65803030b"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "line": 283,
+    "rule": "B101",
+    "code_sha256": "a505fdb6b163d96b062bfae68655717561d5d1153a171100f5a976feebe0ff4d"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "line": 286,
+    "rule": "B101",
+    "code_sha256": "ab8509addb626826a19adfef24c91f3362f43e7d385bb8d7a7a8782d0e96294a"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "line": 287,
+    "rule": "B101",
+    "code_sha256": "99b085788c863ebc2f73e9b5d490d1940cdcd11efa4d57dd83544aa49462f4ca"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "line": 36,
+    "rule": "B101",
+    "code_sha256": "f485a858f22b07e18990bf7f899fab7ad574fe7173da15c25b747aec834fd680"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "line": 37,
+    "rule": "B101",
+    "code_sha256": "857a9805a91884c0653aad7a6159bdecdfe4141ad3f69d56baab5e26ebaaabd6"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "line": 52,
+    "rule": "B105",
+    "code_sha256": "ff3753821e91f85fc9a864f46936d08523abeae047309f81f66d25208f5f7a2e"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "line": 70,
+    "rule": "B101",
+    "code_sha256": "6fb6d068a5e841a53033902cad10f78e5a9b21d4f81d43f61611eb7fa9c859b7"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "line": 77,
+    "rule": "B105",
+    "code_sha256": "7a3e516e7a06414773fa58f254730df59dfdff864e108581b82903ac5fae6182"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 124,
+    "rule": "B101",
+    "code_sha256": "ecb55f83516b0686f7574a196c486006eb68541303edc3ffc7edd8c84ffb88b0"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 127,
+    "rule": "B101",
+    "code_sha256": "a5f4eeb434d54d8cfe3cd0051ede11e0acc300e16751adcc9686dcf87abe7058"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 134,
+    "rule": "B105",
+    "code_sha256": "e993bbabf654c727399c6a32b6630aa803ae9497d7f3692bb232d56b91d23105"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 154,
+    "rule": "B101",
+    "code_sha256": "f064176cf584050ce480e2e57d16899f9c18512861f07e15c4f31047228b442c"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 161,
+    "rule": "B105",
+    "code_sha256": "d8c9ba4a58969cf216fa863c60ac9013674a7b281cac4c52f407e56d5e2ddaa6"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 185,
+    "rule": "B101",
+    "code_sha256": "3cd661dafa7d4d5dcfcb4bf7056b5e6036903dd5d4d452d6ebbd0f360f04a895"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 192,
+    "rule": "B105",
+    "code_sha256": "18669b116a894fb1dd1c1de694ff6f090721a168572c4857ba1c50c45b223afc"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 20,
+    "rule": "B105",
+    "code_sha256": "2904e67c46797bb6c86b457fe956067d8382e6859a8c4e63379aa0eac03451a7"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 223,
+    "rule": "B101",
+    "code_sha256": "18af428112dd3ceca6847c3caa23f77de41854949ff87655f393fd63ab88347b"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 226,
+    "rule": "B101",
+    "code_sha256": "0f12071816566354361da047826d368ccea520b7cdc69bf779d1cd9bb98d3441"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 233,
+    "rule": "B105",
+    "code_sha256": "dcbcf439202dabf28ea71537923cc60a9666b59e3eda687bf3cb004cd8ed0b61"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 271,
+    "rule": "B101",
+    "code_sha256": "ce12ab9a6a034c42c23c3e0570f1c4aa51100887670f7a902a8db11cec33c495"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 286,
+    "rule": "B105",
+    "code_sha256": "3c4e167587c846e3db87cce502f5133161c68ffe57c44a54443cb67db1bbf291"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 308,
+    "rule": "B101",
+    "code_sha256": "198022b9292232e03bbaaced299b69f88aab48f2f8d7da5ca98c17e08e823bb3"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 323,
+    "rule": "B105",
+    "code_sha256": "c5d2bb95019a8ec04ba9f912d5802d95fe6386cac7f3b8d2d1c6334dc7d57b65"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 355,
+    "rule": "B101",
+    "code_sha256": "93c11f589cdb2b8f6bd1007b11aaf5a39701106f6bb46974ec7a03444882835d"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 362,
+    "rule": "B105",
+    "code_sha256": "de9766a79cb1ff1f5328b0956cc195352419f564aeadb401391ffce7d45d5c51"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 385,
+    "rule": "B101",
+    "code_sha256": "c5cd55ad46763235d913753b0473d4fb42969df2ebf55f5bdeb1098b96c5a3d9"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 388,
+    "rule": "B101",
+    "code_sha256": "30a5b17ef60b40c5ad983a37bba4cd48bddf5cd5db6c378af2734482daaf86bd"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 391,
+    "rule": "B101",
+    "code_sha256": "0cc23fa0f04dcfb7c5335d6dab3ec53c3fdbe16d874a65fc221c1d90489b2ee4"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 398,
+    "rule": "B105",
+    "code_sha256": "5bac0073b356aa6ce0f5931523a717f65e5a88f2b7329bdf67a1c9b046e061d2"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 42,
+    "rule": "B101",
+    "code_sha256": "b54a40415707e3b44c48e5c6bf7c6a63540a4f6f3bea4f662aace8570c3f5d96"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 423,
+    "rule": "B101",
+    "code_sha256": "58392ee1a890f817ae40ac910f4c4095dc71a99fc7f60524005c62f87e66e634"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 430,
+    "rule": "B105",
+    "code_sha256": "c15cc049f24c9bb6a5e216441fd60ca326447ba7dca6ed921e9aea6c9f852c4d"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 460,
+    "rule": "B101",
+    "code_sha256": "0526a224d83163509c86da3d453651c628e41a4ff1fa8d4175df938673c530b6"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 467,
+    "rule": "B105",
+    "code_sha256": "ad80b0a96d4cd4e3fd4de7a08ad8e23d3d91e55324dcdb37a2bf2a6216b99a02"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 47,
+    "rule": "B105",
+    "code_sha256": "04600e77527d034b7076cb262c36e3f3b43b9aea4e4d5e689eb3f1bbecd73dc3"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 495,
+    "rule": "B101",
+    "code_sha256": "e1c7a0055fd4639216c3b3152f9b3c983d707333b17b8df12cff04774ca50e69"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 498,
+    "rule": "B101",
+    "code_sha256": "193d270c5a9fea9a15612188293579c094233d675795ff5712736b3628903422"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 505,
+    "rule": "B105",
+    "code_sha256": "6a6080b8791a3c5eb3b7909b9d39fb1a719478d186d2a79da58f152a4e6b5ce7"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 541,
+    "rule": "B101",
+    "code_sha256": "2f22f00083094bfa8e2e954f83d6b5e35b763a9773b529d2c588609f96d0a900"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 556,
+    "rule": "B105",
+    "code_sha256": "7226ba1e037a1f1635309de19e10549f4dd6cf813af9530f17420991e043aca7"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 579,
+    "rule": "B101",
+    "code_sha256": "20afd2d5ab9e5493fb550b8d94f64323b7280ad01a735c28b8f9d2290fec3e2d"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 582,
+    "rule": "B101",
+    "code_sha256": "3ddb34f886d50b34cc9fd6b9f07f60f6312fcbb13094ac2e5f26a58a1fb0078f"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 597,
+    "rule": "B105",
+    "code_sha256": "4aa856e5963a051326f2bfcc16ec0496580f9d1b7f16e24f7c627178842a0dfa"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 629,
+    "rule": "B101",
+    "code_sha256": "686ee43b4d046fb69dd8aed3661d33fdc045eb5fe4f7a5fa3d97480fc7ed0fd6"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 77,
+    "rule": "B101",
+    "code_sha256": "1dfe4f5e4961fb364f95cda63b05ee78254d8549843e1fe5f4c159b01ea1c138"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 80,
+    "rule": "B101",
+    "code_sha256": "b26cf5a2a862e8a7782e0da5f34c55d1e980d4a7fe032864208d683924c649b6"
+  },
+  {
+    "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+    "line": 95,
+    "rule": "B105",
+    "code_sha256": "08796ebd47f68620e789b11c1dae70981745f1928ac8a4c95ea496280ec47cd6"
+  },
+  {
+    "file": "tests/test_regressions.py",
+    "line": 1,
+    "rule": "B404",
+    "code_sha256": "b021e6c854e85b63a74e76a08666377b8656a81be68c1f12f2dc99b743ec81da"
+  },
+  {
+    "file": "tests/test_regressions.py",
+    "line": 16,
+    "rule": "B101",
+    "code_sha256": "ea121583ef83b1ef9060a7a2f63624a985b987760849461466a575d359342f6d"
+  },
+  {
+    "file": "tests/test_regressions.py",
+    "line": 25,
+    "rule": "B101",
+    "code_sha256": "0dca3fe9da866636375c0ca436983bc56ffa945c085ae2aea229387bd6b440d6"
+  },
+  {
+    "file": "tests/test_regressions.py",
+    "line": 26,
+    "rule": "B101",
+    "code_sha256": "d6f172ce21547288e770bccbd45e3d142d4dd04b7bc2814f1620b5352f362d20"
+  },
+  {
+    "file": "tests/test_regressions.py",
+    "line": 27,
+    "rule": "B101",
+    "code_sha256": "78b0329092e7413eaa4045b1812115bddd7255238b62bf644ba8911ff5fdd525"
+  },
+  {
+    "file": "tests/test_regressions.py",
+    "line": 37,
+    "rule": "B101",
+    "code_sha256": "771b582dd0c213b68a330288b446e1651478df1212738acba09cab0e2744ceca"
+  },
+  {
+    "file": "tests/test_regressions.py",
+    "line": 55,
+    "rule": "B101",
+    "code_sha256": "990ce5a29d6cc75e0878fb41b3dda12a06ab9a41c25fda00b2e39488f3fa53c2"
+  },
+  {
+    "file": "tests/test_regressions.py",
+    "line": 56,
+    "rule": "B101",
+    "code_sha256": "9b308007776b872e9691c8bb888f76a7d843dc862b81ca138415d804139ea8f2"
+  },
+  {
+    "file": "tests/test_regressions.py",
+    "line": 57,
+    "rule": "B101",
+    "code_sha256": "ba9aa82ca96b5b8d5d5683fd8137f0f8c2e0b349b2acc69e191e1e7f57ecda51"
+  },
+  {
+    "file": "tests/test_regressions.py",
+    "line": 65,
+    "rule": "B101",
+    "code_sha256": "0af33f846b6ef580400140de0c53b3c1e3cf88e3151d547b5ff80a85960d4da3"
+  },
+  {
+    "file": "tests/test_regressions.py",
+    "line": 76,
+    "rule": "B101",
+    "code_sha256": "23087541cf82b8d5b4d6eca3e00fa28c0a18c4013556f4d65b9c5670f674347b"
+  },
+  {
+    "file": "tests/test_regressions.py",
+    "line": 77,
+    "rule": "B101",
+    "code_sha256": "49657519720f454a45f94afd09c702fd090b545583aaf4456997dd3049d87073"
+  },
+  {
+    "file": "tests/test_regressions.py",
+    "line": 94,
+    "rule": "B101",
+    "code_sha256": "57e0809878879157acbdbd966de80e819e9ba39266880ecd85b3e3c1d2de69d1"
+  },
+  {
+    "file": "tests/test_regressions.py",
+    "line": 95,
+    "rule": "B101",
+    "code_sha256": "2b7bdec615bf5871c1afb95d06e0c388c5ba01233fdfc55eba7393d3fb394823"
+  }
+]
